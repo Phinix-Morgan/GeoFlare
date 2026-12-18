@@ -249,4 +249,4 @@ Data providers: [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/), [OpenStreet
 
 ## License
 
-No standalone project license file is currently included. Check repository and upstream dataset terms before redistribution.
+As stated in the previous README, this project is for internal/demo use unless otherwise specified by the repository owner. No standalone project license file is included. Upstream dataset terms remain separate.
